@@ -119,7 +119,9 @@ If you use the RateAR dataset in any capacity, please cite:
   address = {New York, NY, USA},
   url = {https://doi.org/10.1145/3822517.3848685},
   doi = {10.1145/3822517.3848685},
-  booktitle = {Proceedings of the 2026 32nd ACM Symposium on Virtual Reality Software and Technology},
+  booktitle = {Proceedings of the 32nd ACM Symposium on Virtual Reality Software and Technology},
+  articleno = {35},
+  numpages = {12},
   location = {Sendai, Japan},
   series = {VRST '26}
 }
